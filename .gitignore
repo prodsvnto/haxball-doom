@@ -1,0 +1,3 @@
+engine/doomgeneric/
+engine/wasi-sysroot-*/
+engine/libclang_rt.builtins-*/
