@@ -25,7 +25,7 @@ node tools/build_plugin.js
 ```
 
 ## Datos descargados / Downloaded data
-El plugin descarga `data/freedoom1-lite.wad.gz` la primera vez y comprueba su SHA-256 contra el hash escrito en el plugin. Primero lo intenta desde `raw.githubusercontent.com` y, si falla, desde el release; las dos direcciones apuntan al tag `wad-v1`. Después lo guarda en IndexedDB. Para cambiar el WAD hace falta una versión nueva del plugin.
-/ The plugin downloads `data/freedoom1-lite.wad.gz` once and checks its SHA-256 against the hash written in the plugin. It tries `raw.githubusercontent.com` first and the release as a fallback, both pinned to the `wad-v1` tag, then caches it in IndexedDB. Changing the WAD requires a new plugin version.
+El plugin descarga `data/freedoom1-lite.wad.gz` la primera vez. Lo toma del commit `3a9674b6f473e40a4ed2f141189795b9eaed7180` (fijo, no cambia), primero desde `raw.githubusercontent.com` y, si falla, desde jsDelivr. Comprueba su SHA-256 contra el hash escrito en el plugin y lo guarda en IndexedDB. Para cambiar el WAD hace falta una versión nueva del plugin.
+/ The plugin downloads `data/freedoom1-lite.wad.gz` once, pinned to commit `3a9674b6f473e40a4ed2f141189795b9eaed7180` (raw.githubusercontent.com, with jsDelivr as fallback). It checks its SHA-256 against the hash written in the plugin and caches it in IndexedDB. Changing the WAD requires a new plugin version.
 
 SHA-256 (`data/freedoom1-lite.wad.gz`): `3b7b57736b0add0bfd2526f8a38679c06b06928add341a57ca1d48e1280f12a1`

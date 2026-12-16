@@ -14,7 +14,7 @@
  * (https://github.com/chocolate-doom/chocolate-doom), ambos GPL v2.
  *
  * DATOS DESCARGADOS (usa internet): la primera vez descarga el WAD de Freedoom reducido
- * (episodio 1, sin audio, 4 MB) desde la dirección fija de FREEDOOM_DATA (más abajo). Se verifica
+ * (episodio 1, sin audio, 4 MB) desde FREEDOOM_DATA (más abajo): un archivo fijo de un commit concreto del repo. Se verifica
  * su SHA-256 contra el hash escrito en este archivo; si no coincide, no se usa. Queda guardado en
  * IndexedDB, así que no se descarga de nuevo. Freedoom (https://freedoom.github.io) tiene su propia
  * licencia, tipo BSD: copyright © 2001-2024 Contributors to the Freedoom project, todos los derechos
@@ -79,8 +79,8 @@ module.exports = function(API){
     sha256: "3b7b57736b0add0bfd2526f8a38679c06b06928add341a57ca1d48e1280f12a1",
     size: 4049480,
     urls: [
-      "https://raw.githubusercontent.com/prodsvnto/haxball-doom/wad-v1/data/freedoom1-lite.wad.gz",
-      "https://github.com/prodsvnto/haxball-doom/releases/download/wad-v1/freedoom1-lite.wad.gz"
+      "https://raw.githubusercontent.com/prodsvnto/haxball-doom/3a9674b6f473e40a4ed2f141189795b9eaed7180/data/freedoom1-lite.wad.gz",
+      "https://cdn.jsdelivr.net/gh/prodsvnto/haxball-doom@3a9674b6f473e40a4ed2f141189795b9eaed7180/data/freedoom1-lite.wad.gz"
     ]
   };
 
